@@ -1,10 +1,12 @@
 # Hanami Solitaire
 
-Play Klondike, Spider, FreeCell and Yukon among cherry blossoms. Settle in with a winnable daily deal, or race a friend on the same opening hand.
+Play Klondike, Spider, FreeCell and Yukon among cherry blossoms. Start a winnable daily deal or share an opening hand with a friend.
 
-[Latest release](https://github.com/dominicbirch/hanami-solitaire-releases/releases/latest) · [Install on Garuda Linux](#garuda-linux) · [Host a game](HOSTING.md)
+**[Play Hanami in your browser](https://dominicbirch.github.io/hanami-solitaire-releases/)** · [Latest release](https://github.com/dominicbirch/hanami-solitaire-releases/releases/latest) · [Install on Garuda Linux](#garuda-linux) · [Host a game](HOSTING.md)
 
-![Klondike on the Sakura table, with illustrated crane card backs](docs/table.jpg)
+[![Klondike on the Sakura table, with illustrated crane card backs](docs/table.jpg)](https://dominicbirch.github.io/hanami-solitaire-releases/)
+
+The browser game runs on GitHub Pages with WebAssembly. Once its files have downloaded, you can return offline. Your saves, personal themes and scores stay in your browser. For live races and a shared leaderboard, use a desktop launcher.
 
 ## Downloads for v1.0.0
 
