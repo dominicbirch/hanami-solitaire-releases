@@ -1,7 +1,7 @@
 
 const prefix = 'hanami:' + self.registration.scope + ':'
-const key = prefix + 'c116f8d61d4b'
-const assets = ["./flower.svg","./hanami.wasm","./icon-192.png","./icon-512.png","./","./manifest.webmanifest","./art/court.webp","./art/crane.webp","./art/moon.webp","./art/sakura-tall.webp","./art/sakura.webp","./assets/dm-sans-latin-wght-normal-DZLx6dj7.woff2","./assets/dm-serif-display-latin-400-normal-PZaWxF7G.woff2","./assets/index-CXZWJNj2.js","./assets/index-zhTCWuhO.css","./assets/lora-latin-wght-normal-BpxNguqv.woff2","./audio/spring.mp3","./audio/stream.mp3","./licenses/AssemblyScript.txt","./licenses/DM-Sans.txt","./licenses/DM-Serif-Display.txt","./licenses/Go.txt","./licenses/Lora.txt","./licenses/Lucide.txt"]
+const key = prefix + '63cfef5185d7'
+const assets = ["./flower.svg","./hanami.wasm","./icon-192.png","./icon-512.png","./","./manifest.webmanifest","./art/court.webp","./art/crane.webp","./art/moon.webp","./art/sakura-tall.webp","./art/sakura.webp","./assets/card-scene-sCA7rYjG.js","./assets/dm-sans-latin-wght-normal-DZLx6dj7.woff2","./assets/dm-serif-display-latin-400-normal-PZaWxF7G.woff2","./assets/index-Cx1OylcG.js","./assets/index-DUzv0Mbf.css","./assets/lora-latin-wght-normal-BpxNguqv.woff2","./assets/personal-DUL0jpv1.js","./audio/spring.mp3","./audio/stream.mp3","./licenses/AssemblyScript.txt","./licenses/DM-Sans.txt","./licenses/DM-Serif-Display.txt","./licenses/Go.txt","./licenses/Lora.txt","./licenses/Lucide.txt","./licenses/Three.txt"]
 self.addEventListener('install', e => e.waitUntil(
   caches.open(key).then(async cache => {
     // The same game runs in JavaScript if the browser blocks WebAssembly.
