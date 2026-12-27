@@ -2,13 +2,17 @@
 
 Play Klondike, Spider, FreeCell and Yukon among cherry blossoms. Start a winnable daily deal or share an opening hand with a friend.
 
-**[Play Hanami in your browser](https://dominicbirch.github.io/hanami-solitaire-releases/)** · [Latest release](https://github.com/dominicbirch/hanami-solitaire-releases/releases/latest) · [Install on Garuda Linux](#garuda-linux) · [Host a game](HOSTING.md)
+**[Play Hanami in your browser](https://dominicbirch.github.io/hanami-solitaire-releases/)** · **[Try the 3D table](https://dominicbirch.github.io/hanami-solitaire-releases/?view=3d)** · [Latest release](https://github.com/dominicbirch/hanami-solitaire-releases/releases/latest) · [Install on Garuda Linux](#garuda-linux) · [Host a game](HOSTING.md)
 
 [![Klondike on the Sakura table, with illustrated crane card backs](docs/table.jpg)](https://dominicbirch.github.io/hanami-solitaire-releases/)
 
 The browser game runs on GitHub Pages with WebAssembly. Once its files have downloaded, you can return offline. Your saves, personal themes and scores stay in your browser. For live races and a shared leaderboard, use a desktop launcher.
 
+Try the Three.js table to watch cards lift, turn and settle as you play. Switch views at any time under **Settings → Table → 3D cards** without losing your hand. The browser uses the classic table if WebGL 2 is unavailable.
+
 ## Downloads for v1.0.0
+
+These downloads include the classic table. The 3D option is available in the [browser game](https://dominicbirch.github.io/hanami-solitaire-releases/?view=3d).
 
 | Download | How to play |
 | --- | --- |
